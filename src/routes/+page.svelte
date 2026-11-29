@@ -39,7 +39,7 @@
 			<Button
 				variant="ghost"
 				size="icon"
-				href="https://github.com/SmartSparkCoding/hackanomous"
+				href="https://github.com/JacobNavaratne/hackanomous"
 				target="_blank"
 			>
 				<GithubIcon class="size-4" />

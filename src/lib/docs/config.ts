@@ -6,7 +6,7 @@ export const docsConfig: DocsConfig = {
 		title: 'Hackanomous',
 		description: 'Hackanomous YSWS',
 		social: {
-			github: 'https://github.com/SmartSparkCoding/hackanomous'
+			github: 'https://github.com/JacobNavaratne/hackanomous'
 		}
 	},
 	sidebar: [
